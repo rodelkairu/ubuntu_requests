@@ -50,3 +50,4 @@ https://example.com/ubuntu1.jpg https://example.com/ubuntu2.jpg
 ✓ Image saved to Fetched_Images/ubuntu2.jpg
 
 Connection strengthened. Community enriched.
+Try this image https://upload.wikimedia.org/wikipedia/commons/3/3f/Fronalpstock_big.jpg
